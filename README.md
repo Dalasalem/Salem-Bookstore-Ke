@@ -239,7 +239,7 @@ Edit CSS variables in `css/style.css` :root section:
 
 ### Contact Information
 Update in footer and contact pages:
-- Phone: +254750118647
+- Phone: +254769000633
 - Email: salembookshop66@gmail.com
 - Address:226 Manyera, Migori_Kenya
 
